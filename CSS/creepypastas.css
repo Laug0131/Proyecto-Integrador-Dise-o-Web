@@ -1,0 +1,55 @@
+#creepypastas {
+  width: 100%;
+  padding: 2rem 5rem;
+}
+
+#creepypastas h2 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 2rem;
+  text-align: center;
+  color: rgb(161, 15, 15);
+}
+
+#creepy-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem 5rem;
+}
+
+.creepy figure {
+  display: flex;
+  gap: 2rem;
+}
+
+.creepy figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.creepy figure img {
+  width: 10rem;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.creepy h3 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 1.2rem;
+  color: rgb(161, 15, 15);
+}
+
+.creepy p,
+a {
+  color: #ffffff;
+}
+
+.creepy a:hover {
+  color: rgb(161, 15, 15);
+}

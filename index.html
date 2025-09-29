@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Integrador Diseño Web</title>
+    <link rel="stylesheet" href="CSS/main.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav>
+        <a href="index.html">
+          <img
+            src="./IMG/Logo SINIESTRO.png"
+            alt="Logo Siniestro"
+            class="logo"
+          />
+        </a>
+
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle" class="menu-icon">
+          <img src="IMG/menu.png" class="menu-img" />
+        </label>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#estrenos">Estrenos</a></li>
+          <li><a href="#creepypastas">Creepypastas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="btns-navbar">
+          <a href="signup.html"><button class="signup">Registro</button></a>
+          <a href="signin.html"
+            ><button class="signin">Iniciar Sesión</button></a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <main id="hero-section">
+      <section id="hero-text">
+        <h1>El miedo comienza aquí...</h1>
+        <p>
+          ¿Puedes distinguir entre lo real y lo ficticio... o quedarás atrapado
+          en tu peor pesadilla?
+        </p>
+      </section>
+      <section>
+        <img id="hero-img" src="IMG/Hero.PNG" alt="Imagen de terror" />
+      </section>
+    </main>
+
+    <!-- About Us -->
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        Este espacio está creado para los verdaderos amantes del terror. Aquí
+        descubrirás creepypastas que te helarán la sangre, los estrenos más
+        perturbadores del cine de horror y otros misterios. En cada historia
+        entrarás en un rincón del miedo, donde lo desconocido cobra vida y la
+        línea entre lo real y lo ficticio se desvanece. Bienvenido a la
+        pesadilla que siempre quisiste explorar.
+      </p>
+    </section>
+
+    <!-- Estrenos -->
+    <section id="estrenos">
+      <header>
+        <h2>Próximos Estrenos</h2>
+      </header>
+      <div id="cards-container">
+        <article class="card">
+          <figure class="card-img">
+            <img src="IMG/El Conjuro 4.jpg" alt="El Conjuro 4" />
+            <figcaption class="figcaption-info">
+              <h3>El Conjuro 4</h3>
+              <p>Fecha de estreno: 05/09/2025</p>
+              <a href="#">Sinopsis</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="card">
+          <figure class="card-img">
+            <img src="IMG/Camina o Muere.jpg" alt="Camina o Muere" />
+            <figcaption class="figcaption-info">
+              <h3>Camina o Muere</h3>
+              <p>Fecha de estreno: 18/09/2025</p>
+              <a href="#">Sinopsis</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="card">
+          <figure class="card-img">
+            <img src="IMG/Doll House.jpg" alt="Doll House" />
+            <figcaption class="figcaption-info">
+              <h3>Doll House</h3>
+              <p>Fecha de estreno: 06/11/2025</p>
+              <a href="#">Sinopsis</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="card">
+          <figure class="card-img">
+            <img
+              src="IMG/Five Nights at Freddys.jpg"
+              alt="Five Nights at Freddy's 2"
+            />
+            <figcaption class="figcaption-info">
+              <h3>Five Nights at Freddy's 2</h3>
+              <p>Fecha de estreno: 05/12/2025</p>
+              <a href="#">Sinopsis</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="card">
+          <figure class="card-img">
+            <img src="IMG/Los Extraños 2.jpg" alt="Los Extraños Capítulo 2" />
+            <figcaption class="figcaption-info">
+              <h3>Los Extraños Capítulo 2</h3>
+              <p>Fecha de estreno: 02/10/2025</p>
+              <a href="#">Sinopsis</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="card">
+          <figure class="card-img">
+            <img src="IMG/Telefono Negro 2.jpg" alt="Teléfono Negro 2" />
+            <figcaption class="figcaption-info">
+              <h3>Teléfono Negro 2</h3>
+              <p>Fecha de estreno: 17/10/2025</p>
+              <a href="#">Sinopsis</a>
+            </figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- Creepypastas -->
+    <section id="creepypastas">
+      <header>
+        <h2>Creepypastas</h2>
+      </header>
+      <div id="creepy-container">
+        <article class="creepy">
+          <figure>
+            <img src="IMG/Slenderman.jpg" alt="Slender Man" />
+            <figcaption>
+              <h3>Slender Man</h3>
+              <p>
+                Un ser alto, sin rostro, que aparece en los bosques… ¿te atreves
+                a conocerlo?
+              </p>
+              <a href="#">Leer más</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="creepy">
+          <figure>
+            <img src="IMG/Jeff the killer.jpg" alt="Jeff the Killer" />
+            <figcaption>
+              <h3>Jeff the Killer</h3>
+              <p>
+                Una sonrisa macabra que nunca olvidarás… ¿quieres verla más de
+                cerca?
+              </p>
+              <a href="#">Leer más</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="creepy">
+          <figure>
+            <img src="IMG/Ben Drowned.jpg" alt="Ben Drowned" />
+            <figcaption>
+              <h3>Ben Drowned</h3>
+              <p>
+                Un cartucho maldito de Zelda que esconde secretos
+                escalofriantes… ¿te animas a jugar?
+              </p>
+              <a href="#">Leer más</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="creepy">
+          <figure>
+            <img src="IMG/Smile Dog.jpg" alt="Smile Dog" />
+            <figcaption>
+              <h3>Smile Dog</h3>
+              <p>
+                Una imagen maldita que cambiará tu vida para siempre… ¿abrirías
+                el archivo?
+              </p>
+              <a href="#">Leer más</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="creepy">
+          <figure>
+            <img src="IMG/Habitación 733.jpg" alt="La Habitación 733" />
+            <figcaption>
+              <h3>La Habitación 733</h3>
+              <p>
+                Un dormitorio universitario donde nadie quiere pasar la noche…
+                ¿entrarías tú?
+              </p>
+              <a href="#">Leer más</a>
+            </figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <section id="info-contacto">
+        <ul>
+          <li>
+            <img src="IMG/Ubicación.png" />Calle de las Sombras #13, Cementerio
+            Viejo
+          </li>
+          <li><img src="IMG/Arroba.png" />contactosiniestro@gmail.com</li>
+        </ul>
+        <div id="contenedor-iconos">
+          <a href="https://www.instagram.com/" target="_blank"
+            ><img class="iconos" src="IMG/Instagram.png" alt="Instagram"
+          /></a>
+          <a href="https://www.tiktok.com/" target="_blank"
+            ><img class="iconos" src="IMG/Tik Tok.png" alt="TikTok"
+          /></a>
+          <a href="https://x.com/" target="_blank"
+            ><img class="iconos" src="IMG/X.png" alt="X"
+          /></a>
+        </div>
+      </section>
+
+      <section id="contact-form">
+        <form>
+          <input type="text" required placeholder="Nombres y apellidos" />
+          <input type="email" required placeholder="Correo electrónico" />
+          <input type="text" required placeholder="Asunto" />
+          <textarea
+            cols="30"
+            rows="10"
+            placeholder="Escribe tu mensaje"
+          ></textarea>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </section>
+
+    <section id="iframe">
+      <iframe
+        class="mapa"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3927.902385171117!2d-84.56766750997356!3d10.107075875078687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa0470009145567%3A0x73442ab03231c571!2sBosque%20Embrujado!5e0!3m2!1ses-419!2sco!4v1759029894216!5m2!1ses-419!2sco"
+        width="600"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Siniestro. Todos los derechos reservados</p>
+    </footer>
+  </body>
+</html>

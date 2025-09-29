@@ -1,0 +1,11 @@
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10rem 0rem 2rem 0rem;
+}
+
+footer p {
+    color: #ffffff;
+}

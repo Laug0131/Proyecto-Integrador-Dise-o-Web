@@ -1,0 +1,114 @@
+.logo {
+  width: 15rem;
+  height: auto;
+}
+
+nav {
+  width: 100%;
+  padding: 0 2rem;
+  background: linear-gradient(to bottom, #290101, #000000);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  height: 6rem;
+  z-index: 999;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: all 0.5s;
+}
+
+nav ul li a:hover {
+  color: rgb(161, 15, 15);
+}
+
+.btns-navbar {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.btns-navbar a button {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 3rem;
+  cursor: pointer;
+  transition: all 0.5s ease 0;
+}
+
+.signup:hover {
+  background-color: rgb(207, 207, 207);
+}
+
+.signin {
+  background-color: rgb(161, 15, 15);
+  color: #ffffff;
+}
+
+.signin:hover {
+  background-color: rgb(122, 5, 5);
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-img {
+  width: 2rem;
+  height: auto;
+}
+
+@media (max-width: 991px) {
+  .logo {
+    width: 10rem;
+    height: auto;
+  }
+
+  nav {
+    height: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+    order: 3;
+  }
+
+  nav ul {
+    position: absolute;
+    width: 20rem;
+    top: calc(100% + 0.5rem);
+    right: 0;
+    background-color: rgb(122, 5, 5);
+    padding: 3rem;
+    flex-direction: column;
+    text-align: center;
+    display: none;
+  }
+
+  #menu-toggle:checked ~ ul {
+    display: flex;
+  }
+
+  nav ul li a:hover {
+    color: #000000;
+  }
+}
